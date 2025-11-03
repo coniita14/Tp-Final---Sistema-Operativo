@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistemas Operativos - Constanza Castillo</title>
+    <meta
+      name="description"
+      content="Explora los fundamentos y componentes esenciales que hacen funcionar tu computadora"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+      <div class="container">
+        <div class="nav-content">
+          <button class="nav-logo" onclick="scrollToTop()">
+            Sistemas Operativos
+          </button>
+
+          <div class="nav-desktop">
+            <button data-section="concepto" class="nav-link">Concepto</button>
+            <button data-section="tipos" class="nav-link">Tipos</button>
+            <button data-section="firmware" class="nav-link">Firmware</button>
+            <button data-section="particion" class="nav-link">
+              Particiones
+            </button>
+            <button data-section="kernel" class="nav-link">Kernel</button>
+            <button data-section="gestion" class="nav-link">Gestión</button>
+            <button data-section="interfaz" class="nav-link">Interfaz</button>
+          </div>
+
+          <button class="nav-mobile-toggle" id="mobileMenuBtn">
+            <i data-feather="menu" class="icon"></i>
+          </button>
+        </div>
+
+        <div class="nav-mobile" id="mobileMenu">
+          <button data-section="concepto" class="nav-link-mobile">
+            Concepto
+          </button>
+          <button data-section="tipos" class="nav-link-mobile">Tipos</button>
+          <button data-section="firmware" class="nav-link-mobile">
+            Firmware
+          </button>
+          <button data-section="particion" class="nav-link-mobile">
+            Particiones
+          </button>
+          <button data-section="kernel" class="nav-link-mobile">Kernel</button>
+          <button data-section="gestion" class="nav-link-mobile">
+            Gestión
+          </button>
+          <button data-section="interfaz" class="nav-link-mobile">
+            Interfaz
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-gradient"></div>
+      <div class="hero-image">
+        <img
+          src="public/Sistemas_Operativos.jpg"
+          alt="Operating Systems Interface"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Sistemas <span class="gradient-text">Operativos</span>
+          </h1>
+          <p class="hero-subtitle">
+            Explora los fundamentos y componentes esenciales que hacen funcionar
+            tu computadora
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Concepto -->
+      <section id="concepto" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="monitor"></i>
+              </div>
+              <h2 class="card-title">¿Qué es un Sistema Operativo?</h2>
+            </div>
+            <p class="card-description">
+              El software fundamental que gestiona el hardware y los recursos de
+              tu computadora
+            </p>
+          </div>
+          <div class="card-content">
+            <p class="text-lg">
+              Un Sistema Operativo (SO) es el software más importante que se
+              ejecuta en una computadora. Actúa como intermediario entre el
+              usuario y el hardware, gestionando todos los recursos del sistema.
+              Sin él, una computadora sería simplemente un conjunto de
+              componentes electrónicos sin capacidad de realizar tareas útiles.
+            </p>
+
+            <div class="info-box info-box-secondary">
+              <h4 class="info-box-title">
+                <i data-feather="sparkles" class="icon-sm"></i>
+                Funciones principales:
+              </h4>
+              <ul class="info-list">
+                <li class="info-item">
+                  <span class="bullet"></span>
+                  <div>
+                    <strong>Gestionar el hardware:</strong> Controla CPU,
+                    memoria, disco duro y periféricos
+                  </div>
+                </li>
+                <li class="info-item">
+                  <span class="bullet"></span>
+                  <div>
+                    <strong>Interfaz de usuario:</strong> Permite la
+                    comunicación entre personas y máquinas
+                  </div>
+                </li>
+                <li class="info-item">
+                  <span class="bullet"></span>
+                  <div>
+                    <strong>Ejecutar programas:</strong> Administra la ejecución
+                    de aplicaciones y procesos
+                  </div>
+                </li>
+                <li class="info-item">
+                  <span class="bullet"></span>
+                  <div>
+                    <strong>Proteger el sistema:</strong> Garantiza seguridad de
+                    datos y recursos
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="info-box info-box-primary">
+              <h4 class="info-box-title-primary">💡 ¿Sabías que?</h4>
+              <p class="text-sm">
+                El primer sistema operativo fue desarrollado en los años 1950
+                para computadoras mainframe. Hoy en día, existen miles de
+                millones de dispositivos ejecutando sistemas operativos, desde
+                smartphones hasta supercomputadoras.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tipos de SO -->
+      <section id="tipos" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="layers"></i>
+              </div>
+              <h2 class="card-title">Tipos de Sistemas Operativos</h2>
+            </div>
+            <p class="card-description">
+              Diferentes categorías según su uso y arquitectura
+            </p>
+          </div>
+          <div class="card-content">
+            <div class="image-container">
+              <img
+                src="../src/assets/os-types.jpg"
+                alt="Different types of operating systems"
+              />
+            </div>
+            <div class="grid-2">
+              <div class="feature-box feature-box-primary">
+                <h4 class="feature-title">
+                  <i data-feather="server" class="icon-sm"></i>
+                  Por Servicios
+                </h4>
+                <ul class="feature-list">
+                  <li>
+                    <span class="dot dot-primary"></span> Monousuario /
+                    Multiusuario
+                  </li>
+                  <li>
+                    <span class="dot dot-primary"></span> Monotarea / Multitarea
+                  </li>
+                  <li>
+                    <span class="dot dot-primary"></span> Centralizados /
+                    Distribuidos
+                  </li>
+                </ul>
+              </div>
+              <div class="feature-box feature-box-secondary">
+                <h4 class="feature-title">
+                  <i data-feather="monitor" class="icon-sm"></i>
+                  Ejemplos Comunes
+                </h4>
+                <ul class="feature-list">
+                  <li>
+                    <span class="dot dot-secondary"></span> Windows, macOS,
+                    Linux
+                  </li>
+                  <li><span class="dot dot-secondary"></span> Unix, BSD</li>
+                  <li><span class="dot dot-secondary"></span> Android, iOS</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Firmware -->
+      <section id="firmware" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="zap"></i>
+              </div>
+              <h2 class="card-title">Firmware</h2>
+            </div>
+            <p class="card-description">
+              Software de bajo nivel integrado en el hardware
+            </p>
+          </div>
+          <div class="card-content">
+            <div class="image-container">
+              <img
+                src="public/firmware.jpg"
+                alt="Firmware circuit board with microchip"
+              />
+            </div>
+            <p class="text-lg">
+              El firmware es un programa que está grabado permanentemente en el
+              hardware. Controla funciones específicas del dispositivo y sirve
+              como puente entre el hardware y el sistema operativo.
+            </p>
+            <div class="info-box info-box-accent">
+              <h4 class="info-box-title-accent">
+                Características del Firmware:
+              </h4>
+              <ul class="text-sm">
+                <li>✦ Se almacena en memoria ROM o flash</li>
+                <li>✦ Persiste incluso cuando el dispositivo está apagado</li>
+                <li>✦ Controla funciones básicas del hardware</li>
+                <li>
+                  ✦ Puede actualizarse para mejorar funcionalidad o seguridad
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2 mt-6">
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="settings"></i>
+                </div>
+                <h2 class="card-title">BIOS</h2>
+              </div>
+              <p class="card-description">Basic Input/Output System</p>
+            </div>
+            <div class="card-content">
+              <p class="text-sm">
+                Sistema tradicional de inicialización de hardware desde los años
+                1980.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <span class="dot dot-primary"></span> Interfaz de 16 bits
+                </li>
+                <li>
+                  <span class="dot dot-primary"></span> Limitado a discos de 2.2
+                  TB
+                </li>
+                <li>
+                  <span class="dot dot-primary"></span> Arranque más lento
+                </li>
+                <li>
+                  <span class="dot dot-primary"></span> No soporta Secure Boot
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="zap"></i>
+                </div>
+                <h2 class="card-title">UEFI</h2>
+              </div>
+              <p class="card-description">
+                Unified Extensible Firmware Interface
+              </p>
+            </div>
+            <div class="card-content">
+              <p class="text-sm">
+                Estándar moderno que reemplaza al BIOS tradicional.
+              </p>
+              <ul class="feature-list">
+                <li>
+                  <span class="dot dot-secondary"></span> Interfaz de 32/64 bits
+                </li>
+                <li>
+                  <span class="dot dot-secondary"></span> Soporta discos mayores
+                  a 2.2 TB
+                </li>
+                <li>
+                  <span class="dot dot-secondary"></span> Arranque más rápido
+                  (Fast Boot)
+                </li>
+                <li>
+                  <span class="dot dot-secondary"></span> Secure Boot para mayor
+                  seguridad
+                </li>
+                <li>
+                  <span class="dot dot-secondary"></span> Interfaz gráfica
+                  mejorada
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partición de Disco -->
+      <section id="particion" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="hard-drive"></i>
+              </div>
+              <h2 class="card-title">Partición de Disco</h2>
+            </div>
+            <p class="card-description">
+              División lógica del espacio de almacenamiento
+            </p>
+          </div>
+          <div class="card-content">
+            <div class="image-container">
+              <img
+                src="public/particionesdeldiscoduro.jpg"
+                alt="Hard disk partitions visualization"
+              />
+            </div>
+            <p class="text-lg">
+              Una partición es una división lógica de un disco duro que permite
+              organizar y separar datos, instalar múltiples sistemas operativos
+              o mejorar el rendimiento del sistema.
+            </p>
+
+            <div class="info-box info-box-accent-alt">
+              <h4 class="info-box-title">✨ Beneficios de particionar:</h4>
+              <ul class="text-sm">
+                <li>
+                  🔹 Organización mejorada de archivos del sistema y datos
+                  personales
+                </li>
+                <li>
+                  🔹 Instalación de múltiples sistemas operativos (dual boot)
+                </li>
+                <li>🔹 Mayor seguridad: aislamiento de datos críticos</li>
+                <li>
+                  🔹 Mejor rendimiento en operaciones de lectura/escritura
+                </li>
+                <li>🔹 Facilita backups y recuperación de datos</li>
+              </ul>
+            </div>
+
+            <div class="partition-types">
+              <h4 class="partition-types-title">
+                Tipos principales de particiones:
+              </h4>
+              <div class="grid-3">
+                <div class="partition-card partition-card-primary">
+                  <p class="partition-name">Primaria</p>
+                  <p class="partition-desc">
+                    Contiene sistemas operativos booteables
+                  </p>
+                  <p class="partition-info">Máximo: 4 por disco (MBR)</p>
+                </div>
+                <div class="partition-card partition-card-secondary">
+                  <p class="partition-name">Extendida</p>
+                  <p class="partition-desc">
+                    Contenedor para particiones lógicas
+                  </p>
+                  <p class="partition-info">Permite superar límite de 4</p>
+                </div>
+                <div class="partition-card partition-card-accent">
+                  <p class="partition-name">Lógica</p>
+                  <p class="partition-desc">Reside dentro de la extendida</p>
+                  <p class="partition-info">Sin límite de cantidad</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kernel -->
+      <section id="kernel" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="cpu"></i>
+              </div>
+              <h2 class="card-title">Kernel (Núcleo)</h2>
+            </div>
+            <p class="card-description">El corazón del sistema operativo</p>
+          </div>
+          <div class="card-content">
+            <div class="image-container">
+              <img
+                src="Kernel.webp"
+                alt="Operating system kernel visualization"
+              />
+            </div>
+            <p class="text-lg">
+              El kernel es el componente central del sistema operativo. Gestiona
+              las operaciones más básicas y críticas del sistema, actuando como
+              puente entre el software y el hardware. Es la primera capa de
+              software que se carga cuando arranca la computadora.
+            </p>
+
+            <div class="kernel-responsibilities">
+              <h4 class="kernel-title">⚡ Responsabilidades del Kernel:</h4>
+              <div class="grid-2">
+                <div class="responsibility-item">
+                  <i data-feather="cpu" class="icon-resp icon-primary"></i>
+                  <span>Gestión de procesos y threads</span>
+                </div>
+                <div class="responsibility-item">
+                  <i
+                    data-feather="hard-drive"
+                    class="icon-resp icon-secondary"
+                  ></i>
+                  <span>Gestión de memoria RAM</span>
+                </div>
+                <div class="responsibility-item">
+                  <i
+                    data-feather="hard-drive"
+                    class="icon-resp icon-accent"
+                  ></i>
+                  <span>Control de dispositivos I/O</span>
+                </div>
+                <div class="responsibility-item">
+                  <i data-feather="folder" class="icon-resp icon-primary"></i>
+                  <span>Sistema de archivos</span>
+                </div>
+                <div class="responsibility-item">
+                  <i data-feather="shield" class="icon-resp icon-secondary"></i>
+                  <span>Seguridad y protección</span>
+                </div>
+                <div class="responsibility-item">
+                  <i data-feather="share-2" class="icon-resp icon-accent"></i>
+                  <span>Comunicación entre procesos</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="grid-3">
+              <div class="kernel-type kernel-type-primary">
+                <h5 class="kernel-type-title">Kernel Monolítico</h5>
+                <p class="kernel-type-desc">
+                  Todas las funciones en un solo espacio de memoria (Linux,
+                  Unix)
+                </p>
+              </div>
+              <div class="kernel-type kernel-type-secondary">
+                <h5 class="kernel-type-title">Microkernel</h5>
+                <p class="kernel-type-desc">
+                  Solo funciones esenciales en el kernel (Minix, QNX)
+                </p>
+              </div>
+              <div class="kernel-type kernel-type-accent">
+                <h5 class="kernel-type-title">Kernel Híbrido</h5>
+                <p class="kernel-type-desc">
+                  Combina ambos enfoques (Windows NT, macOS)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gestión de Recursos -->
+      <section id="gestion" class="section">
+        <div class="section-header">
+          <h2 class="section-title">Gestión de Recursos del SO</h2>
+          <p class="section-subtitle">
+            Administración eficiente de todos los componentes del sistema
+          </p>
+        </div>
+
+        <div class="image-container large">
+          <img
+            src="public/introduccion-sistemas-operativos.jpg"
+            alt="System processes and resource management"
+          />
+        </div>
+
+        <div class="grid-3">
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="cpu"></i>
+                </div>
+                <h3 class="card-title">Procesos</h3>
+              </div>
+              <p class="card-description">Gestión de programas en ejecución</p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Creación y terminación de procesos</li>
+                <li>✓ Planificación (scheduling) de CPU</li>
+                <li>✓ Sincronización entre procesos</li>
+                <li>✓ Comunicación entre procesos (IPC)</li>
+                <li>✓ Manejo de deadlocks</li>
+              </ul>
+              <p class="card-note">
+                Un proceso es un programa en ejecución con su propio espacio de
+                memoria
+              </p>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="hard-drive"></i>
+                </div>
+                <h3 class="card-title">Memoria</h3>
+              </div>
+              <p class="card-description">
+                Administración del almacenamiento RAM
+              </p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Asignación y liberación de memoria</li>
+                <li>✓ Memoria virtual (swap)</li>
+                <li>✓ Paginación y segmentación</li>
+                <li>✓ Caché de memoria</li>
+                <li>✓ Protección de espacios de memoria</li>
+              </ul>
+              <p class="card-note">
+                La memoria virtual permite ejecutar programas más grandes que la
+                RAM física
+              </p>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="monitor"></i>
+                </div>
+                <h3 class="card-title">Dispositivos E/S</h3>
+              </div>
+              <p class="card-description">Control de entrada y salida</p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Controladores de dispositivos (drivers)</li>
+                <li>✓ Buffers y caché de E/S</li>
+                <li>✓ Spooling (impresión diferida)</li>
+                <li>✓ Gestión de interrupciones</li>
+                <li>✓ DMA (Direct Memory Access)</li>
+              </ul>
+              <p class="card-note">
+                Los drivers actúan como traductores entre el SO y el hardware
+              </p>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="folder"></i>
+                </div>
+                <h3 class="card-title">Archivos</h3>
+              </div>
+              <p class="card-description">Sistema de archivos y directorios</p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Creación y eliminación de archivos</li>
+                <li>✓ Organización jerárquica (directorios)</li>
+                <li>✓ Permisos de acceso (lectura, escritura)</li>
+                <li>✓ Métodos de acceso (secuencial, directo)</li>
+                <li>✓ Sistemas: FAT32, NTFS, ext4, APFS</li>
+              </ul>
+              <p class="card-note">
+                El sistema de archivos determina cómo se organizan y recuperan
+                los datos
+              </p>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="shield"></i>
+                </div>
+                <h3 class="card-title">Seguridad</h3>
+              </div>
+              <p class="card-description">Protección del sistema y datos</p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Autenticación de usuarios</li>
+                <li>✓ Control de acceso (ACL)</li>
+                <li>✓ Cifrado de datos</li>
+                <li>✓ Detección de amenazas y malware</li>
+                <li>✓ Firewall integrado</li>
+                <li>✓ Actualizaciones de seguridad</li>
+              </ul>
+              <p class="card-note">
+                La seguridad multicapa protege contra accesos no autorizados
+              </p>
+            </div>
+          </div>
+
+          <div class="topic-card">
+            <div class="card-header">
+              <div class="card-icon-wrapper">
+                <div class="card-icon">
+                  <i data-feather="share-2"></i>
+                </div>
+                <h3 class="card-title">Comunicaciones</h3>
+              </div>
+              <p class="card-description">Redes y conectividad</p>
+            </div>
+            <div class="card-content">
+              <ul class="feature-list">
+                <li>✓ Protocolos de red (TCP/IP, UDP)</li>
+                <li>✓ Gestión de conexiones</li>
+                <li>✓ Compartición de recursos en red</li>
+                <li>✓ Seguridad en red (VPN, SSL/TLS)</li>
+                <li>✓ DNS y resolución de nombres</li>
+              </ul>
+              <p class="card-note">
+                Permite la comunicación entre dispositivos locales y remotos
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interfaz de Usuario -->
+      <section id="interfaz" class="section">
+        <div class="topic-card">
+          <div class="card-header">
+            <div class="card-icon-wrapper">
+              <div class="card-icon">
+                <i data-feather="users"></i>
+              </div>
+              <h2 class="card-title">Interfaz con el Usuario</h2>
+            </div>
+            <p class="card-description">
+              Formas de interactuar con el sistema operativo
+            </p>
+          </div>
+          <div class="card-content">
+            <p class="text-lg">
+              La interfaz de usuario es el medio por el cual las personas
+              interactúan con el sistema operativo. Determina cómo los usuarios
+              ejecutan comandos, gestionan archivos y controlan aplicaciones.
+            </p>
+
+            <div class="grid-2">
+              <div class="interface-card interface-card-primary">
+                <div class="interface-header">
+                  <div class="interface-icon">
+                    <i data-feather="monitor"></i>
+                  </div>
+                  <h4 class="interface-title">GUI (Interfaz Gráfica)</h4>
+                </div>
+
+                <p class="interface-desc">
+                  Interfaz visual que utiliza elementos gráficos como ventanas,
+                  iconos, menús y puntero del mouse para permitir una
+                  interacción intuitiva con el sistema.
+                </p>
+
+                <div class="interface-detail">
+                  <h5 class="interface-detail-title">
+                    Componentes principales:
+                  </h5>
+                  <ul class="interface-list">
+                    <li>• Ventanas y escritorios virtuales</li>
+                    <li>• Iconos y atajos visuales</li>
+                    <li>• Menús contextuales y barras de herramientas</li>
+                    <li>• Drag & drop (arrastrar y soltar)</li>
+                    <li>• Notificaciones visuales</li>
+                  </ul>
+                </div>
+
+                <div class="interface-detail">
+                  <h5 class="interface-detail-title">Ventajas:</h5>
+                  <ul class="interface-list">
+                    <li>✓ Fácil de aprender para principiantes</li>
+                    <li>✓ Intuitiva y visualmente atractiva</li>
+                    <li>✓ Multitarea visual eficiente</li>
+                  </ul>
+                </div>
+
+                <div class="interface-examples">
+                  <strong>Ejemplos:</strong> Windows, macOS, GNOME, KDE Plasma,
+                  Unity
+                </div>
+              </div>
+
+              <div class="interface-card interface-card-secondary">
+                <div class="interface-header">
+                  <div class="interface-icon">
+                    <i data-feather="server"></i>
+                  </div>
+                  <h4 class="interface-title">CLI (Línea de Comandos)</h4>
+                </div>
+
+                <p class="interface-desc">
+                  Interfaz basada en texto donde los usuarios escriben comandos
+                  para interactuar con el sistema. Ofrece control preciso y
+                  poderosas capacidades de automatización.
+                </p>
+
+                <div class="interface-detail">
+                  <h5 class="interface-detail-title">Características:</h5>
+                  <ul class="interface-list">
+                    <li>• Comandos de texto precisos</li>
+                    <li>• Scripts y automatización</li>
+                    <li>• Pipes y redirección de datos</li>
+                    <li>• Variables de entorno</li>
+                    <li>• Historial de comandos</li>
+                  </ul>
+                </div>
+
+                <div class="interface-detail">
+                  <h5 class="interface-detail-title">Ventajas:</h5>
+                  <ul class="interface-list">
+                    <li>✓ Mayor control y precisión</li>
+                    <li>✓ Muy eficiente para tareas repetitivas</li>
+                    <li>✓ Consume menos recursos del sistema</li>
+                  </ul>
+                </div>
+
+                <div class="interface-examples">
+                  <strong>Ejemplos:</strong> Bash, Zsh, PowerShell, CMD, Fish
+                </div>
+              </div>
+            </div>
+
+            <div class="other-interfaces">
+              <h4 class="other-interfaces-title">
+                <i data-feather="sparkles" class="icon-sm"></i>
+                Otros tipos de interfaces:
+              </h4>
+              <div class="grid-2">
+                <div class="small-interface-card">
+                  <h5 class="small-interface-title">
+                    🎤 Interfaz por Voz (VUI)
+                  </h5>
+                  <p class="small-interface-desc">
+                    Control mediante comandos de voz
+                  </p>
+                  <p class="small-interface-example">
+                    Ej: Siri, Cortana, Google Assistant
+                  </p>
+                </div>
+                <div class="small-interface-card">
+                  <h5 class="small-interface-title">👆 Interfaz Táctil</h5>
+                  <p class="small-interface-desc">
+                    Interacción mediante gestos en pantalla
+                  </p>
+                  <p class="small-interface-example">
+                    Ej: iOS, Android, Windows Touch
+                  </p>
+                </div>
+                <div class="small-interface-card">
+                  <h5 class="small-interface-title">
+                    📱 TUI (Text User Interface)
+                  </h5>
+                  <p class="small-interface-desc">
+                    Gráfica pero basada en caracteres ASCII
+                  </p>
+                  <p class="small-interface-example">
+                    Ej: Midnight Commander, htop, vim
+                  </p>
+                </div>
+                <div class="small-interface-card">
+                  <h5 class="small-interface-title">🌐 Interfaz Web</h5>
+                  <p class="small-interface-desc">
+                    Acceso mediante navegador web
+                  </p>
+                  <p class="small-interface-example">
+                    Ej: Chrome OS, interfaces de administración
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-box info-box-primary">
+              <h4 class="info-box-title-primary">
+                💡 Evolución de las Interfaces
+              </h4>
+              <p class="text-sm">
+                Las interfaces han evolucionado desde simples líneas de comando
+                en los años 1960 hasta las sofisticadas interfaces multimodales
+                de hoy, que combinan voz, gestos, táctil y tradicional. El
+                futuro apunta hacia interfaces de realidad aumentada (AR) y
+                realidad virtual (VR), así como interfaces adaptativas
+                impulsadas por inteligencia artificial.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">
+          Trabajo Final - Sistema Operativo - Constanza Castillo
+        </p>
+      </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
